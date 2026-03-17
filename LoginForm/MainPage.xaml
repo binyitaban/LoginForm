@@ -1,0 +1,83 @@
+﻿<Page
+    x:Class="LoginForm.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:LoginForm"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+        
+        <Image Source="/Assets/greenbg.png"
+               Stretch="UniformToFill"
+               />
+
+        <Rectangle Fill="#66000000"/>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="50"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Orientation="Vertical"
+                        Spacing="20"
+                        CornerRadius="15" 
+                        Grid.Row="1"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        Padding="50,25,50,25"
+                        BorderBrush="White"
+                        BorderThickness="1.3"
+                        >
+
+                <Rectangle Fill="#66000000"/>
+
+                <TextBlock Text="LOGIN" FontSize="35" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center"/>
+
+                <TextBlock Text="Username" FontSize="22" FontWeight="Medium" Foreground="White"/>
+                
+                <TextBox Name="username_"
+                         Padding="20" FontSize="22" FontWeight="Medium" Foreground="White"
+                         Width="500"
+                         CornerRadius="13"
+                         BorderBrush="White" BorderThickness="1.2"
+                         />
+
+                <TextBlock Text="Password" FontSize="22" FontWeight="Medium" Foreground="White"/>
+
+                <PasswordBox Name="password_"
+                             Padding="20" FontSize="22" FontWeight="Medium" Foreground="White"
+                             Width="500"
+                             CornerRadius="13"
+                             BorderBrush="White" BorderThickness="1.2"
+                             />
+
+                <Button Name="btnlogin"
+                        FontSize="22" FontWeight="Bold" 
+                        Content="Login"
+                        Background="Transparent"
+                        HorizontalAlignment="Center"
+                        Foreground="White"
+                        BorderBrush="White"
+                        BorderThickness="1.2"
+                        CornerRadius="13"
+                        Width="150"
+                        Padding="0,15,0,15"
+                        Margin="0,30,0,30" Click="btnlogin_Click"
+                        />
+
+
+            </StackPanel>
+            
+        </Grid>
+
+
+
+
+
+
+    </Grid>
+</Page>
